@@ -1,13 +1,13 @@
 
 <div align="center">
-   <img src="assets/Logo/logo-full-dark.svg" alt="Methodia Logo" width="500">
+   <img src="assets/Logo/logo-full.svg" alt="Methodia Logo" width="500">
   <p><strong>Plataforma para Protocolos Científicos Ejecutables, Validación Dimensional y Reproducibilidad</strong></p>
 
   ![TypeScript](https://img.shields.io/badge/TypeScript-Strict-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React 19](https://img.shields.io/badge/React-19-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind CSS 4](https://img.shields.io/badge/Tailwind_CSS-4-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) ![TanStack Query 5](https://img.shields.io/badge/TanStack_Query-5-FF4154?style=flat-square&logo=reactquery&logoColor=white) ![NestJS 11](https://img.shields.io/badge/NestJS-11-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![PostgreSQL 18](https://img.shields.io/badge/PostgreSQL_18-Drizzle_ORM-316192?style=flat-square&logo=postgresql&logoColor=white) ![Valkey + BullMQ](https://img.shields.io/badge/Valkey-BullMQ-DC382D?style=flat-square&logo=redis&logoColor=white) ![Python 3.12](https://img.shields.io/badge/Python-3.12%2B-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-Sci_Worker-009688?style=flat-square&logo=fastapi&logoColor=white)
 
   <p><em>Conecta el diseño del método con la captura en laboratorio: validación de unidades físicas, trabajo offline y resultados sellados con SHA-256.</em></p>
 
-  <p><sub><strong>Estado:</strong> En desarrollo · <strong>Código:</strong> Repositorio privado · <strong>Tech Lead:</strong> Esteban Calo Rodríguez</sub></p>
+  <p><sub><strong>Estado:</strong> En desarrollo · <strong>Código:</strong> Repositorio privado · <strong>Tech Lead:</strong> Esteban Calo Rodríguez · <strong>Validación Científica:</strong> <a href="https://jcalo.es">Dra. Jessica Calo Rodríguez</a></sub></p>
 </div>
 
 ---
@@ -117,3 +117,13 @@ flowchart TD
 
 * **Repositorio escaparate:** Este documento resume el enfoque de producto y la arquitectura técnica como referencia de portafolio y currículum.
 * **Calidad y verificación:** Tipado estricto y pruebas automatizadas en TypeScript (`node:test`) y Python (`pytest`, `mypy` strict, `ruff`), con entorno de servicios reproducible vía Docker Compose.
+
+---
+
+## Validación Científica
+
+* **Dra. Jessica Calo Rodríguez** — *Doctora en Biología · Investigadora posdoctoral*  
+  Acuicultura · Fisiología de peces · Biología nutricional  
+  Responsable de la validación científica de los flujos operativos y protocolos de la plataforma.
+
+  [![Web](https://img.shields.io/badge/Web-jcalo.es-0d9488?style=flat-square)](https://jcalo.es) [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--8469--4999-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-8469-4999) [![Scopus](https://img.shields.io/badge/Scopus-57221766276-E9711C?style=flat-square&logo=scopus&logoColor=white)](https://www.scopus.com/authid/detail.uri?authorId=57221766276) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jessica_Calo-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jessica-calo-064aab177)
